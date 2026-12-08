@@ -1,16 +1,26 @@
-## Hi there 👋
+# Joban Grewal
 
-<!--
-**itsjobangrewal/itsjobangrewal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer building open-source developer tooling, AI agent workflows, and reliable utilities in **TypeScript**, **C# / .NET**, and **Python**.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Developer Tooling & Automation** — lightweight CLIs, GitHub Actions, and zero-dependency utilities with strict typing and automated tests.
+- **AI & Agent Infrastructure** — MCP servers, coding-agent workflows, and reproducible evaluation harnesses.
+- **Open-Source Contributions** — contributing bug fixes, test coverage, type safety, and documentation improvements across active TypeScript and Python repositories.
+
+## Core Stack
+
+- **Languages:** TypeScript, JavaScript, C#, Python
+- **Ecosystems:** Node.js, .NET, React / Next.js, FastAPI
+- **Tooling & Ops:** Git, GitHub Actions, Docker, Playwright, pytest, Vitest
+
+## How I Work in Open Source
+
+- Ship under permissive OSI-approved licenses (**MIT** / **Apache-2.0**)
+- Pair every feature or bug fix with reproducible tests and green CI
+- Keep pull requests small, well-scoped, and easy to review
+
+## Connect
+
+- **GitHub:** [@itsjobangrewal](https://github.com/itsjobangrewal)
+- **Location:** Calgary, Canada
