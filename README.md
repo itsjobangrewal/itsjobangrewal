@@ -2,6 +2,10 @@
 
 Software developer building open-source developer tooling, AI agent workflows, and reliable utilities in **TypeScript**, **C# / .NET**, and **Python**.
 
+## Featured Open Source
+
+- **[exchange-cal](https://github.com/itsjobangrewal/exchange-cal)** — Zero-dependency TypeScript exchange & futures trading calendar keyed by ISO-10383 MIC codes (NYSE, NASDAQ, CME Globex, TSX, NSE, LSE). Runs on Node 18+, Bun, Deno, and Edge runtimes.
+  
 ## Current Focus
 
 - **Developer Tooling & Automation** — lightweight CLIs, GitHub Actions, and zero-dependency utilities with strict typing and automated tests.
