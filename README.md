@@ -5,6 +5,7 @@ Software developer building open-source developer tooling, AI agent workflows, a
 ## Featured Open Source
 
 - **[exchange-cal](https://github.com/itsjobangrewal/exchange-cal)** — Zero-dependency TypeScript exchange & futures trading calendar keyed by ISO-10383 MIC codes (NYSE, NASDAQ, CME Globex, TSX, NSE, LSE). Runs on Node 18+, Bun, Deno, and Edge runtimes.
+- **[sharelift](https://github.com/itsjobangrewal/sharelift)** — Resumable, multi-threaded Python CLI & library to inspect and sync SharePoint / OneDrive for Business drives via browser-extracted `_api/v2.0` cURL tokens — no Azure AD OAuth app required.
 
 ## Deepchart Indicators (Docs)
 
