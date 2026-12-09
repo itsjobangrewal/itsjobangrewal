@@ -12,18 +12,18 @@ Software developer building open-source developer tooling, AI agent workflows, a
   - **[CVD Prototype (Advanced Order Flow) V1.0](https://my.deepcharts.com/checkout/marketplace/package/788)** — Pure price-chart overlay for regular exhaustion & hidden absorption divergences, `[A+]`/`[A]` setup scoring with COT trapped traders (`⚡TRAP`), and Absorption Defense Rays.
   - **[CVD Prototype (Multi-Swing & Subchart Edition) V2.0](https://my.deepcharts.com/checkout/marketplace/package/814)** — Multi-pane (`PriceChart`, protected `CvdSubchart`, `Both`) edition scanning up to 32 swing pivots per isolated session with intrabar delta-rejection checks, configurable COT polarity, cooldowns, and zone deduplication.
   - **Marketplace:** [immortaltrades on Deepcharts](https://my.deepcharts.com/checkout/marketplace/immortaltrades)
-  
+
 ## Current Focus
 
 - **Developer Tooling & Automation** — lightweight CLIs, GitHub Actions, and zero-dependency utilities with strict typing and automated tests.
-- **AI & Agent Infrastructure** — MCP servers, coding-agent workflows, and reproducible evaluation harnesses.
-- **Open-Source Contributions** — contributing bug fixes, test coverage, type safety, and documentation improvements across active TypeScript and Python repositories.
+- **Order-Flow & Market Infrastructure** — custom .NET 10 / Volumetrica Deepchart indicators and ISO-10383 exchange/futures calendar tooling.
+- **Open-Source Contributions** — contributing bug fixes, test coverage, type safety, and documentation improvements across active TypeScript and JavaScript repositories.
 
 ## Core Stack
 
 - **Languages:** TypeScript, JavaScript, C#, Python
-- **Ecosystems:** Node.js, .NET, React / Next.js, FastAPI
-- **Tooling & Ops:** Git, GitHub Actions, Docker, Playwright, pytest, Vitest
+- **Ecosystems:** Node.js, .NET 10, React / Next.js, FastAPI
+- **Tooling & Ops:** Git, GitHub Actions, Biome, Docker, Playwright, pytest, Vitest
 
 ## How I Work in Open Source
 
