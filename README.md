@@ -5,6 +5,13 @@ Software developer building open-source developer tooling, AI agent workflows, a
 ## Featured Open Source
 
 - **[exchange-cal](https://github.com/itsjobangrewal/exchange-cal)** — Zero-dependency TypeScript exchange & futures trading calendar keyed by ISO-10383 MIC codes (NYSE, NASDAQ, CME Globex, TSX, NSE, LSE). Runs on Node 18+, Bun, Deno, and Edge runtimes.
+
+## Deepchart Indicators (Docs)
+
+- **[deepchart-indicators-docs](https://github.com/itsjobangrewal/deepchart-indicators-docs)** — Architecture and feature documentation (docs-only) for two custom C# / .NET 10 trading indicators built on [`VolumetricaTrading/deepchart-indicators-api`](https://github.com/VolumetricaTrading/deepchart-indicators-api):
+  - **CVD Prototype Fixed** — Price-chart & subchart CVD divergence, COT trapped-traders detection, A+/A/B setup scoring, and absorption defense rays.
+  - **HTF Power of Three (PO3)** — Pure-overlay higher-timeframe AMD synthetic candle projection, persistent OHLC liquidity levels, and realtime countdown HUD.
+  - **Marketplace:** [immortaltrades on Deepcharts](https://my.deepcharts.com/checkout/marketplace/immortaltrades)
   
 ## Current Focus
 
