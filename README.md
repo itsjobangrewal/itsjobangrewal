@@ -40,5 +40,4 @@ Software developer building open-source developer tooling, AI agent workflows, a
 
 - **GitHub:** [@itsjobangrewal](https://github.com/itsjobangrewal)
 - **Deepcharts Marketplace:** [immortaltrades](https://my.deepcharts.com/checkout/marketplace/immortaltrades)
-- **Instagram:** [@itsjobangrewal](https://www.instagram.com/itsjobangrewal)
 - **Location:** Calgary, Canada
