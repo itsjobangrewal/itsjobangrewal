@@ -14,6 +14,10 @@ Software developer building open-source developer tooling, AI agent workflows, a
   - **[CVD Prototype (Multi-Swing & Subchart Edition) V2.0](https://my.deepcharts.com/checkout/marketplace/package/814)** — Multi-pane (`PriceChart`, protected `CvdSubchart`, `Both`) edition scanning up to 32 swing pivots per isolated session with intrabar delta-rejection checks, configurable COT polarity, cooldowns, and zone deduplication.
   - **Marketplace:** [immortaltrades on Deepcharts](https://my.deepcharts.com/checkout/marketplace/immortaltrades)
 
+## Also Building
+
+- **[Punjabi-Deluxe-Saloon](https://github.com/itsjobangrewal/Punjabi-Deluxe-Saloon)** — A retro Punjabi music web app (React + TypeScript + Vite) celebrating 2000s Deluxe Saloon-era songs. [Live site](https://itsjobangrewal.github.io/Punjabi-Deluxe-Saloon/)
+
 ## Current Focus
 
 - **Developer Tooling & Automation** — lightweight CLIs, GitHub Actions, and zero-dependency utilities with strict typing and automated tests.
@@ -35,4 +39,6 @@ Software developer building open-source developer tooling, AI agent workflows, a
 ## Connect
 
 - **GitHub:** [@itsjobangrewal](https://github.com/itsjobangrewal)
+- **Deepcharts Marketplace:** [immortaltrades](https://my.deepcharts.com/checkout/marketplace/immortaltrades)
+- **Instagram:** [@itsjobangrewal](https://www.instagram.com/itsjobangrewal)
 - **Location:** Calgary, Canada
